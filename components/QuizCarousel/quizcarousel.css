@@ -1,0 +1,167 @@
+.qc-area {
+  width: 100%;
+  height: 19rem;
+  position: relative;
+}
+
+.slide {
+  height: 100%;
+  width: 100%;
+  position: absolute;
+  transition: transform 0.5s ease-in-out;
+}
+
+.slide-lang {
+  background: var(--slide-lang-bg);
+}
+
+.slide-general {
+  background: var(--slide-general-bg);
+}
+
+.slide-web {
+  background: var(--slide-web-bg);
+}
+
+.qc-slide-details {
+  width: 70%;
+  text-align: start;
+  position: absolute;
+  top: 4rem;
+  left: 5rem;
+}
+
+.slide-details-title {
+  font-size: 3rem;
+  color: white;
+}
+
+.slide-details-subtitle {
+  font-size: 1.2rem;
+  color: rgba(255, 255, 255, 0.9);
+  margin-bottom: 30px;
+}
+
+.slide-cta-btn {
+  padding: 12px 28px;
+  font-size: 1.1rem;
+  font-weight: 700;
+  border: 2px solid rgba(255, 255, 255, 0.8);
+  border-radius: 50px;
+  background: rgba(255, 255, 255, 0.15);
+  color: white;
+  cursor: pointer;
+  z-index: 1;
+  position: relative;
+  transition: all 0.3s ease;
+  backdrop-filter: blur(4px);
+}
+
+.slide-cta-btn:hover {
+  background: rgba(255, 255, 255, 0.3);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  transform: translateY(-2px);
+}
+
+.slide-cta-btn:active {
+  transform: translateY(0);
+}
+
+.qc-slide-icon {
+  color: white;
+  opacity: 0.15;
+  position: absolute;
+  font-size: 25rem;
+  rotate: 20deg;
+  top: -15px;
+  right: 0;
+}
+
+.qc-btn {
+  font-size: 2.2rem;
+  color: rgba(255, 255, 255, 0.466);
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.qc-btn:hover {
+  color: white;
+}
+
+.qc-btn:active {
+  transform: translateY(2px);
+}
+
+.qc-btn-right {
+  display: flex;
+  height: 100%;
+  position: absolute;
+  right: 20px;
+  top: 0;
+}
+
+.qc-btn-left {
+  display: flex;
+  height: 100%;
+  position: absolute;
+  left: 20px;
+  top: 0;
+}
+
+.highlight-boxes {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  top: 18rem;
+  gap: 5px;
+}
+
+.slide-box {
+  height: 3px;
+  width: 30px;
+  background-color: rgba(245, 245, 245, 0.521);
+  transition: background-color 0.3s ease-in;
+}
+
+.selected {
+  background-color: white;
+}
+
+@media only screen and (min-width: 601px) and (max-width: 1024px) {
+  .slide-details-title {
+    font-size: 2.5rem;
+    color: white;
+  }
+
+  .slide-details-subtitle {
+    font-size: 1rem;
+  }
+}
+
+@media only screen and (max-width: 600px) {
+  .slide-details-title {
+    font-size: 1.5rem;
+  }
+
+  .slide-details-subtitle {
+    font-size: 0.7rem;
+  }
+
+  .qc-slide-details {
+    text-align: start;
+    position: absolute;
+    top: 5rem;
+    left: 3rem;
+  }
+
+  .qc-slide-icon {
+    color: white;
+    opacity: 0.15;
+    position: absolute;
+    font-size: 18rem;
+    rotate: 20deg;
+    top: 0px;
+    right: -4rem;
+  }
+}

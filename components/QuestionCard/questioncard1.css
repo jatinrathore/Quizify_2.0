@@ -1,0 +1,123 @@
+.question-card {
+  margin-bottom: 10px;
+  padding: 10px;
+  border-radius: var(--radius-md);
+  background: var(--bg-accent-soft);
+  position: relative;
+  overflow: hidden;
+  cursor: pointer;
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--border-accent);
+  transition: all 0.3s ease;
+}
+
+.question-card:hover {
+  scale: 1.02;
+  transition: all 0.4s ease-out;
+  transform-origin: left top;
+  box-shadow: var(--card-hover-shadow);
+}
+
+.question-options {
+  margin-left: 10px;
+  margin-top: 10px;
+}
+
+.question-title {
+  display: flex;
+  font-weight: 700;
+  color: var(--text-heading);
+}
+
+.row {
+  display: flex;
+  flex-direction: row;
+}
+
+.opt-area {
+  color: var(--text-secondary);
+  margin-bottom: 10px;
+  cursor: pointer;
+  width: fit-content;
+  display: flex;
+}
+
+.opt-area:hover {
+  color: var(--text-primary);
+}
+
+.opt-box {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 10px;
+  width: 25px;
+  height: 25px;
+  border-radius: 50%;
+  border: 2px solid var(--text-secondary);
+  font-weight: 700;
+}
+
+.opt-text {
+  display: inline;
+  font-weight: 600;
+}
+
+.opt-icon {
+  display: none;
+  background-color: var(--success);
+  border-radius: 50%;
+  color: white;
+  font-size: 16px;
+  margin-left: 10px;
+}
+
+.question-card-bg-icon {
+  position: absolute;
+  rotate: -30deg;
+  top: -100px;
+  right: 20px;
+  font-size: 20rem;
+  font-weight: 900;
+  opacity: 0.08;
+  color: var(--accent);
+}
+
+/* if selected right option */
+.green .opt-box {
+  color: var(--success);
+  border-color: var(--success);
+}
+
+.green .opt-text {
+  color: var(--success);
+}
+
+.green .opt-icon {
+  display: inline-block;
+}
+
+/* if selected wrong option */
+.crossed .opt-text {
+  opacity: 0.3;
+}
+
+.crossed .opt-box {
+  opacity: 0.3;
+}
+
+@media only screen and (max-width: 800px) {
+  .question-title {
+    font-size: 0.9rem;
+  }
+
+  .question-options {
+    font-size: 0.9rem;
+  }
+
+  .question-card-bg-icon {
+    top: -80px;
+    right: 10px;
+    font-size: 17rem;
+  }
+}

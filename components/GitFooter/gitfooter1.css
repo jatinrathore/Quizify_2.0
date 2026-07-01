@@ -1,0 +1,38 @@
+.git-footer-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 40px;
+}
+
+.git-footer-text {
+  display: flex;
+  align-items: center;
+  color: var(--footer-color);
+  gap: 5px;
+  font-weight: 500;
+}
+
+.git-footer-text:hover,
+.git-footer-logo:hover {
+  color: var(--footer-hover);
+}
+
+.git-footer-logo {
+  font-size: 30px;
+  color: var(--footer-color);
+}
+
+@media only screen and (max-width: 600px) {
+  .git-footer-container {
+    padding: 10px 20px;
+  }
+
+  .git-footer-text {
+    font-size: 12px;
+  }
+
+  .git-footer-logo {
+    font-size: 18px;
+  }
+}
