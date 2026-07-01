@@ -7,6 +7,8 @@ import {
   Button,
   Image,
   Text,
+  Spinner,
+  Center,
 } from "@chakra-ui/react";
 import axios from "axios";
 import { useState, Suspense } from "react";
@@ -162,7 +164,13 @@ const ResetPasswordContent = () => {
 
 export default function ResetPasswordPage() {
   return (
-    <Suspense fallback={<div>Loading Reset Password...</div>}>
+    <Suspense
+      fallback={
+        <Center h="100vh">
+          <Spinner size="xl" thickness="4px" color="violet" />
+        </Center>
+      }
+    >
       <ResetPasswordContent />
     </Suspense>
   );

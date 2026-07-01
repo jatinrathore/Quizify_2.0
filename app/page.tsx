@@ -1,6 +1,6 @@
 "use client";
 
-import { Text } from "@chakra-ui/react";
+import { Text, Spinner, Center } from "@chakra-ui/react";
 import GitFooter from "@/components/GitFooter";
 import NavBar from "@/components/NavBar";
 import { TbBrandCss3 } from "react-icons/tb";
@@ -124,7 +124,13 @@ const DashboardContent = () => {
 
 export default function DashboardPage() {
   return (
-    <Suspense fallback={<div>Loading Dashboard...</div>}>
+    <Suspense
+      fallback={
+        <Center h="100vh">
+          <Spinner size="xl" thickness="4px" color="violet" />
+        </Center>
+      }
+    >
       <DashboardContent />
     </Suspense>
   );
